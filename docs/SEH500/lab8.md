@@ -21,13 +21,13 @@ In this last lab of the course, we'll use code in assembly language and C progra
 
 ### Reading Input using Polling
 
-1. First, let's setup our project in a similar manner as Lab 7. Create a new project and ensure the following driver is available in addition to the default settings.
+1. Create a new project and ensure the following driver is selected in addition to the default settings.
 
     - pit
 
-    If there are missing driver and SDK components from your project, you may add them at any time by clicking **Manage SDK Component** at the top of the project explorer or **Right click on the project > SDK Management > Manage SDK Component**.
+    If there are missing driver and SDK components from your project after the initial setup, you may add them at any time by clicking **Manage SDK Component** at the top of the project explorer or **Right click on the project > SDK Management > Manage SDK Component**.
 
-1. Use the **ConfigTools > Config Tools Overview** or right click on your project in the **Project Explorer** and open the **MCUXpresso Config Tools > Open Tools Overview** windows to enable he following:
+1. Use the **ConfigTools > Config Tools Overview** or right click on your project in the **Project Explorer** then open the **MCUXpresso Config Tools > Open Tools Overview** windows to enable the following:
 
     Under Pins > Functional groups, ensure the followings are enabled:
 
@@ -114,7 +114,7 @@ $$
 
 This is a common method calculator use to approximate trigonometric functions.
 
-1. Go to **ConfigTools > Peripherals** from the top menu. In the "Components" tab, Under "Peripheral drivers (Device specific)" add the "PIT" configuration components. Set up the PIT at **1us** (one microsecond interval).
+1. Open **ConfigTools > Peripherals** from the top menu. In the "Components" tab, Under "Peripheral drivers (Device specific)" add the "PIT" configuration components then set up the PIT at **1us** (one microsecond interval).
 
 1. Add a Global variable `loop_timer` and the PIT ISR at the end of your code. We'll use them to measure execution time.
 
